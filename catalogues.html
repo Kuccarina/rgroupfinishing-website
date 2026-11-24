@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download Catalogues — R Group Finishing</title>
+<meta name="description" content="Download product catalogues for R Group Finishing's range of windows, doors, tiling, and interior finishing solutions in Malta and Gozo.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Download Catalogues — R Group Finishing">
+<meta property="og:description" content="Download product catalogues for R Group Finishing's range of windows, doors, tiling, and interior finishing solutions in Malta and Gozo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.rgroupmt.com/catalogues">
+<meta property="og:image" content="https://www.rgroupmt.com/uploads/4.jpg">
+<meta property="og:locale" content="en_MT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.rgroupmt.com/catalogues">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rgroupmt.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Catalogues", "item": "https://www.rgroupmt.com/catalogues" }
+  ]
+}
+</script>
+
+<style>
+/* ─── TOKENS ─────────────────────────────────────────────── */
+:root {
+  --ink:     #0D0D10;
+  --ink-mid: #404050;
+  --ink-lite:#8A8A9A;
+  --bg:      #F7F6F3;
+  --bg-alt:  #FFFFFF;
+  --dark:    #0F1015;
+  --darker:  #09090C;
+  --accent:  #DAA84D;
+  --accent2: #1D3F52;
+  --radius:  6px;
+  --max:     1160px;
+  --font-h:  'Oswald', sans-serif;
+  --font-b:  'Plus Jakarta Sans', sans-serif;
+}
+
+/* ─── RESET ──────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-b); background: var(--bg); color: var(--ink); line-height: 1.6; }
+img  { display: block; max-width: 100%; }
+a    { color: inherit; text-decoration: none; }
+ul   { list-style: none; }
+
+/* ─── UTILITIES ──────────────────────────────────────────── */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+.btn  { display: inline-block; padding: 14px 32px; font-family: var(--font-h); font-size: 1rem; letter-spacing: .08em; font-weight: 600; text-transform: uppercase; border-radius: var(--radius); transition: transform .2s, box-shadow .2s, filter .2s, border-color .2s, background .2s; cursor: pointer; border: 2px solid transparent; }
+.btn-primary { background: var(--accent); color: #0D0D10; }
+.btn-primary:hover  { filter: brightness(1.1); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(232,184,75,.35); }
+.btn-primary:active { transform: translateY(0); }
+.btn-primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.section-label { font-family: var(--font-h); font-size: .78rem; letter-spacing: .25em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.section-title { font-family: var(--font-h); font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; line-height: 1.1; color: var(--ink); }
+
+/* ─── REVEAL ─────────────────────────────────────────────── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .55s ease, transform .55s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: .1s; }
+.reveal-delay-2 { transition-delay: .2s; }
+.reveal-delay-3 { transition-delay: .3s; }
+.section-title.light { color: #fff; }
+
+/* ─── CONTACT ────────────────────────────────────────────── */
+#contact { padding: 100px 0; background: #1a344c; position: relative; overflow: hidden; }
+#contact::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 70% 50%, rgba(232,184,75,.07), transparent 60%);
+}
+.contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 80px; align-items: start; position: relative; z-index: 1; }
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; gap: 48px; } }
+.contact-info .section-title { margin-bottom: 20px; }
+.contact-info p { color: rgba(255,255,255,.6); line-height: 1.75; margin-bottom: 36px; }
+.contact-details { display: flex; flex-direction: column; gap: 16px; }
+.contact-detail { display: flex; align-items: center; gap: 14px; color: rgba(255,255,255,.7); font-size: .95rem; }
+.contact-detail-icon {
+  width: 40px; height: 40px; border-radius: 8px;
+  background: rgba(232,184,75,.15); border: 1px solid rgba(232,184,75,.3);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.contact-detail-icon svg { color: var(--accent); }
+.contact-form { background: #fff; border-radius: 12px; padding: 40px 36px; }
+@media (max-width: 480px) { .contact-form { padding: 28px 20px; } }
+.form-title { font-family: var(--font-h); font-size: 1.4rem; font-weight: 700; color: var(--ink); margin-bottom: 24px; }
+.form-group { margin-bottom: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
+.form-group label { display: block; font-size: .82rem; font-weight: 600; color: var(--ink-mid); margin-bottom: 6px; letter-spacing: .03em; text-transform: uppercase; }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%; padding: 12px 14px; border: 1.5px solid #e0e0e0;
+  border-radius: var(--radius); font-family: var(--font-b); font-size: .95rem;
+  color: var(--ink); background: #fafafa; transition: border-color .2s, box-shadow .2s;
+  outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(232,184,75,.15); background: #fff; }
+.form-group textarea { resize: vertical; min-height: 110px; }
+.form-submit { margin-top: 8px; }
+.form-submit .btn { width: 100%; text-align: center; justify-content: center; padding: 16px; font-size: 1rem; }
+.form-note { font-size: .78rem; color: var(--ink-lite); text-align: center; margin-top: 12px; }
+.form-success { display: none; text-align: center; padding: 32px; }
+.form-success svg { color: var(--accent); margin: 0 auto 16px; }
+.form-success h3 { font-family: var(--font-h); font-size: 1.4rem; color: var(--ink); margin-bottom: 8px; }
+.form-success p  { font-size: .9rem; color: var(--ink-mid); }
+
+/* ─── NAV ────────────────────────────────────────────────── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: var(--bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(13,13,16,.08);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px; max-width: var(--max); margin: 0 auto; padding: 0 24px;
+}
+.nav-logo-img { height: 64px; width: auto; display: block; border-radius: 4px; }
+.nav-links { display: flex; gap: 32px; }
+.nav-links a { font-size: .88rem; font-weight: 500; color: var(--ink-mid); letter-spacing: .04em; transition: color .2s; }
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.active { color: var(--accent); }
+.nav-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.nav-cta { font-size: .88rem; }
+@media (max-width: 860px) { .nav-links { display: none; } .nav-cta { display: none; } }
+
+/* ─── PAGE HEADER ────────────────────────────────────────── */
+.page-header {
+  padding: 140px 0 72px;
+  background: var(--dark);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.page-header::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 20% 50%, rgba(29,63,82,.45) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 60% at 80% 30%, rgba(218,168,77,.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+.page-header .section-label { position: relative; }
+.page-header .section-title { color: #fff; position: relative; margin-bottom: 16px; }
+.page-header-sub {
+  font-size: 1.05rem; color: rgba(255,255,255,.55); max-width: 520px;
+  margin: 0 auto; position: relative;
+}
+
+/* ─── CATALOGUE GRID ─────────────────────────────────────── */
+.catalogues-section { padding: 80px 0 100px; }
+.catalogues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+  margin-top: 48px;
+}
+.catalogue-card {
+  background: var(--bg-alt);
+  border: 1px solid #e8e6e0;
+  border-radius: 10px;
+  padding: 36px 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: box-shadow .25s, transform .25s;
+}
+.catalogue-card:hover {
+  box-shadow: 0 8px 32px rgba(13,13,16,.1), 0 2px 8px rgba(218,168,77,.08);
+  transform: translateY(-3px);
+}
+.catalogue-icon {
+  width: 48px; height: 48px;
+  background: rgba(218,168,77,.12);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.catalogue-icon svg { width: 24px; height: 24px; color: var(--accent); }
+.catalogue-name {
+  font-family: var(--font-h);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: .03em;
+  line-height: 1.2;
+}
+.catalogue-desc {
+  font-size: .9rem;
+  color: var(--ink-mid);
+  line-height: 1.6;
+  flex: 1;
+}
+.catalogue-meta {
+  display: flex; align-items: center; gap: 10px;
+  font-size: .78rem; color: var(--ink-lite);
+  font-weight: 500; letter-spacing: .04em;
+  padding-top: 4px;
+  border-top: 1px solid #ebebeb;
+}
+.catalogue-meta svg { width: 14px; height: 14px; flex-shrink: 0; }
+.btn-download {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 13px 24px;
+  background: var(--dark);
+  color: #fff;
+  font-family: var(--font-h);
+  font-size: .92rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background .2s, transform .2s, box-shadow .2s;
+  width: 100%;
+  text-decoration: none;
+}
+.btn-download:hover {
+  background: var(--accent2);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(29,63,82,.3);
+}
+.btn-download:active { transform: translateY(0); }
+.btn-download:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.btn-download svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+/* ─── FOOTER ─────────────────────────────────────────────── */
+footer { background: var(--bg-alt); padding: 56px 0 32px; border-top: 1px solid rgba(13,13,16,.1); }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+.footer-brand img { height: 40px; width: auto; border-radius: 4px; margin-bottom: 14px; }
+.footer-brand p { font-size: .88rem; color: var(--ink-mid); line-height: 1.7; max-width: 260px; }
+.footer-col h4 { font-family: var(--font-h); font-size: .85rem; font-weight: 600; color: var(--ink); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 16px; }
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col ul li a { font-size: .88rem; color: var(--ink-mid); transition: color .2s; }
+.footer-col ul li a:hover { color: var(--ink); }
+.footer-bottom { border-top: 1px solid rgba(13,13,16,.08); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+.footer-bottom p { font-size: .82rem; color: var(--ink-lite); }
+
+/* ─── WHATSAPP FAB ───────────────────────────────────────── */
+.whatsapp-fab {
+  position: fixed; bottom: 24px; right: 24px; z-index: 500;
+  width: 56px; height: 56px; background: #25D366; color: #fff;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,.4); transition: transform .2s, box-shadow .2s;
+}
+.whatsapp-fab:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,.5); }
+
+/* ─── MOBILE NAV ─────────────────────────────────────────── */
+.nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 6px; }
+.nav-burger span { display: block; width: 24px; height: 2px; background: var(--ink); transition: all .25s; border-radius: 2px; }
+@media (max-width: 860px) { .nav-burger { display: flex; } }
+.nav-mobile { display: none; position: fixed; inset: 68px 0 0 0; background: rgba(9,9,12,0.98); z-index: 99; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+.nav-mobile.open { display: flex; }
+.nav-mobile a:not(.btn) { font-family: var(--font-h); font-size: 1.5rem; color: rgba(255,255,255,.8); letter-spacing: .06em; transition: color .2s; text-transform: uppercase; }
+.nav-mobile a:not(.btn):hover { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" aria-label="R Group Finishing — Home">
+      <img src="assets/logo.png" alt="R Group Finishing" class="nav-logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="catalogues" class="active">Download Catalogues</a></li>
+    </ul>
+    <a href="index.html#contact" class="btn btn-primary nav-cta">Free Quote</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+  <a href="index.html"          onclick="closeMobileNav()">Home</a>
+  <a href="index.html#services" onclick="closeMobileNav()">Services</a>
+  <a href="index.html#about"    onclick="closeMobileNav()">About</a>
+  <a href="index.html#reviews"  onclick="closeMobileNav()">Reviews</a>
+  <a href="index.html#gallery"  onclick="closeMobileNav()">Gallery</a>
+  <a href="catalogues"     onclick="closeMobileNav()">Download Catalogues</a>
+  <a href="index.html#contact" class="btn btn-primary" onclick="closeMobileNav()">Free Quote</a>
+</div>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="wrap">
+    <p class="section-label">Resources</p>
+    <h1 class="section-title">Download Catalogues</h1>
+    <p class="page-header-sub">Browse our full product range and download the catalogues that matter to your project.</p>
+  </div>
+</header>
+
+<main>
+  <section class="catalogues-section">
+    <div class="wrap">
+      <div class="catalogues-grid">
+
+        <!-- Decorati -->
+        <div class="catalogue-card reveal">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="1"/><line x1="4" y1="12" x2="20" y2="12"/></svg>
+          </div>
+          <div class="catalogue-name">Decorati<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">Laminated Internal Doors</span></div>
+          <p class="catalogue-desc">Full range of laminated internal doors in a variety of finishes, colours, and panel designs for contemporary and classic interiors.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-decorati.pdf" download aria-label="Download Decorati Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- Essenze e Laccati -->
+        <div class="catalogue-card reveal" style="transition-delay:.07s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 12h.01M15 12h.01"/></svg>
+          </div>
+          <div class="catalogue-name">Essenze e Laccati<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">Veneered &amp; Sprayed Internal Doors</span></div>
+          <p class="catalogue-desc">Premium veneered and spray-lacquered internal doors with natural wood grain and high-gloss lacquer options for refined interiors.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-essenze-laccati.pdf" download aria-label="Download Essenze e Laccati Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- New Collection Internal Doors -->
+        <div class="catalogue-card reveal" style="transition-delay:.14s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="2" width="18" height="20" rx="1"/><line x1="11" y1="7" x2="13" y2="7"/><path d="M12 12a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" fill="currentColor"/></svg>
+          </div>
+          <div class="catalogue-name">New Collection<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">Internal Doors</span></div>
+          <p class="catalogue-desc">The latest internal door designs — contemporary profiles, innovative panel compositions, and new finish options for modern spaces.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-new-collection-doors.pdf" download aria-label="Download New Collection Internal Doors Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- Esterni — Wooden Windows -->
+        <div class="catalogue-card reveal" style="transition-delay:.21s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          </div>
+          <div class="catalogue-name">Esterni<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">Wooden Windows</span></div>
+          <p class="catalogue-desc">Traditionally crafted wooden window systems with natural finishes, custom sizing, and weatherproofing treatments for lasting performance.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-esterni-wooden-windows.pdf" download aria-label="Download Esterni Wooden Windows Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- Security Doors General -->
+        <div class="catalogue-card reveal" style="transition-delay:.28s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="catalogue-name">Security Doors<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">General Catalogue</span></div>
+          <p class="catalogue-desc">Complete security door range with anti-intrusion ratings, locking systems, panel options, and certifications for residential and commercial use.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-security-general.pdf" download aria-label="Download Security Doors General Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- Security Doors Aurea -->
+        <div class="catalogue-card reveal" style="transition-delay:.35s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <div class="catalogue-name">Security Doors<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">Aurea New Collection</span></div>
+          <p class="catalogue-desc">The Aurea premium security door collection — elevated aesthetics with maximum protection, available in exclusive finishes and panel designs.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-security-aurea.pdf" download aria-label="Download Security Doors Aurea Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- PVC Main Doors -->
+        <div class="catalogue-card reveal" style="transition-delay:.42s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="2" width="18" height="20" rx="1"/><circle cx="16" cy="12" r="1" fill="currentColor"/></svg>
+          </div>
+          <div class="catalogue-name">PVC Main Doors<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">&nbsp;</span></div>
+          <p class="catalogue-desc">High-performance PVC entrance doors with multi-point locking, thermal insulation profiles, and glazing options for front doors and main entrances.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-pvc-main-doors.pdf" download aria-label="Download PVC Main Doors Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- Technical Steel Fire Doors -->
+        <div class="catalogue-card reveal" style="transition-delay:.49s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="2" width="18" height="20" rx="1"/><line x1="3" y1="8" x2="21" y2="8"/><path d="M9 14h6"/></svg>
+          </div>
+          <div class="catalogue-name">Technical Steel Fire Doors<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">&nbsp;</span></div>
+          <p class="catalogue-desc">Certified steel fire-rated doors for commercial, industrial, and residential applications — EI30 to EI120 ratings, compliant with European standards.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-steel-fire-doors.pdf" download aria-label="Download Technical Steel Fire Doors Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+        <!-- Porta Pivot -->
+        <div class="catalogue-card reveal" style="transition-delay:.56s">
+          <div class="catalogue-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+          </div>
+          <div class="catalogue-name">Porta Pivot<br><span style="font-size:.9rem; font-weight:400; color:var(--ink-mid)">&nbsp;</span></div>
+          <p class="catalogue-desc">Statement pivot door systems combining architectural drama with precision engineering — oversized formats, flush finishes, and concealed hardware.</p>
+          <div class="catalogue-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <a class="btn-download" href="uploads/catalogue-porta-pivot.pdf" download aria-label="Download Porta Pivot Catalogue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Now
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title light reveal">Ready to Get Started?</h2>
+        <p class="reveal reveal-delay-1">Fill out the form and we'll get back to you within a few hours. Or give us a call — we answer.</p>
+        <div class="contact-details reveal reveal-delay-2">
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 4px;">
+              <a href="tel:+35677092277" style="color:inherit">+356 7709 2277 (Mobile)</a>
+              <a href="tel:+35677025256" style="color:inherit">+356 7702 5256 (Mobile)</a>
+              <a href="tel:+35627038527" style="color:inherit">+356 2703 8527 (Landline)</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <a href="mailto:info@rgroupmt.com" style="color:inherit">info@rgroupmt.com</a>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <span>Malta &amp; Gozo</span>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <span>Mon–Fri, 9am–6pm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <div id="form-wrap">
+          <div class="form-title">Get a Free Estimate</div>
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first_name" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last_name" placeholder="Smith" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+356 XXXX XXXX" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option>Window Installation</option>
+                <option>Door Installation</option>
+                <option>Sliding &amp; Glass Systems</option>
+                <option>Interior Finishing</option>
+                <option>Bespoke Commercial &amp; Residential Projects</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Description</label>
+              <textarea id="message" name="message" placeholder="Tell us about your project — size, location, timeline, any specific details..."></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">Send My Request →</button>
+            </div>
+            <p class="form-note">We respond within a few hours during business hours. No spam, ever.</p>
+          </form>
+        </div>
+        <div class="form-success" id="form-success">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="22"/><polyline points="16 24 22 30 32 18"/></svg>
+          <h3>Request Sent!</h3>
+          <p>We'll be in touch shortly. Thank you for reaching out to R Group Finishing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION MAP -->
+<section id="location-map" style="padding: 80px 0; background: var(--bg);">
+  <div class="wrap">
+    <div style="margin-bottom: 40px; text-align: center;">
+      <div class="section-label reveal">Visit Us</div>
+      <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:12px">Our Location</h2>
+    </div>
+    <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.1); height: 450px; max-width: 1000px; margin: 0 auto;">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d823.4598223762292!2d14.509999700000002!3d35.8505658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x130e5bd34569b661%3A0x93790def2b6214c!2sR%20Group%20Finishing%20Ltd!5e0!3m2!1sen!2smt!4v1713092652000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="R Group Finishing">
+        <p>Premium window, door, and interior finishing specialists across Malta &amp; Gozo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Window Installation</a></li>
+          <li><a href="index.html#services">Door Installation</a></li>
+          <li><a href="index.html#services">Sliding &amp; Glass</a></li>
+          <li><a href="index.html#services">Interior Finishing</a></li>
+          <li><a href="index.html#services">Bespoke Commercial &amp; Residential Projects</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#reviews">Reviews</a></li>
+          <li><a href="index.html#gallery">Our Work</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+35677092277">+356 7709 2277</a></li>
+          <li><a href="tel:+35677025256">+356 7702 5256</a></li>
+          <li><a href="tel:+35627038527">+356 2703 8527</a></li>
+          <li><a href="mailto:info@rgroupmt.com">info@rgroupmt.com</a></li>
+          <li><a href="https://maps.app.goo.gl/J1p1pmmPHcAViU5W9" target="_blank" rel="noopener noreferrer">Location</a></li>
+          <li><a href="https://www.facebook.com/RGroupMalta" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="#contact">Free Estimate</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 R Group Finishing. All rights reserved.</p>
+      <p>Malta &amp; Gozo</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/35677092277" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Chat with R Group Finishing on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+/* ─── SCROLL REVEAL ─── */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+/* ─── FORM ──────────────────────────── */
+document.getElementById('contact-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const data = new FormData(this);
+  const res = await fetch(this.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
+  if (res.ok) {
+    document.getElementById('form-wrap').style.display = 'none';
+    document.getElementById('form-success').style.display = 'block';
+  } else {
+    alert('Something went wrong. Please call us directly.');
+  }
+});
+
+/* ─── MOBILE NAV ─── */
+const burger = document.getElementById('nav-burger');
+const mobileNav = document.getElementById('nav-mobile');
+burger.addEventListener('click', () => {
+  const open = mobileNav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+  mobileNav.setAttribute('aria-hidden', !open);
+});
+function closeMobileNav() {
+  mobileNav.classList.remove('open');
+  burger.setAttribute('aria-expanded', 'false');
+  mobileNav.setAttribute('aria-hidden', 'true');
+}
+</script>
+</body>
+</html>
