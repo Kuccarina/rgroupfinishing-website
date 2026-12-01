@@ -289,11 +289,13 @@ nav {
   aspect-ratio: 4/5;
   box-shadow: 0 24px 50px -16px rgba(13,13,16,.18), 0 8px 24px -12px rgba(13,13,16,.12);
 }
-.about-block-img img {
+.about-block-img img,
+.team-photo img {
   width: 100%; height: 100%; object-fit: cover; display: block;
   transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.about-block-img:hover img { transform: scale(1.05); }
+.about-block-img:hover img,
+.team-photo:hover img { transform: scale(1.05); }
 .about-year-badge {
   position: absolute;
   bottom: 22px; left: 22px;
@@ -332,10 +334,11 @@ nav {
 }
 .about-cta { text-align: center; margin-top: 64px; }
 .team-section { max-width: 1080px; margin: 80px auto 0; }
-.team-section > .section-label { text-align: center; margin-bottom: 32px; }
+.team-section > .about-block-marker { margin-bottom: 32px; }
 .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .team-photo {
   aspect-ratio: 4/5;
+  overflow: hidden;
   background: var(--bg-alt);
   border: 1px solid rgba(13,13,16,.08);
   border-radius: 14px;
@@ -872,22 +875,28 @@ footer { background: var(--bg-alt); padding: 56px 0 32px; border-top: 1px solid 
     </div>
 
     <section class="team-section" aria-labelledby="team-heading">
-      <h2 class="section-label reveal" id="team-heading">The Team</h2>
+      <h2 class="about-block-marker reveal" id="team-heading">The Team</h2>
       <div class="team-grid">
         <article class="team-profile reveal">
-          <div class="team-photo" aria-hidden="true"></div>
+          <div class="team-photo">
+            <img src="uploads/about-founder.jpg" alt="Ryan Polidano at the Malta showroom" loading="lazy">
+          </div>
           <h3 class="step-title">Ryan Polidano</h3>
           <p class="section-label">Founder &amp; Director</p>
           <p class="step-desc">Ryan Polidano is the founder of R Group Finishing Ltd, driven by an entrepreneurial vision and a passion for quality and innovation. Through his leadership and determination, he has guided the company's growth, shaping its direction and establishing its reputation in the industry. His focus remains on business development, customer satisfaction and continuously raising the standards of the company.</p>
         </article>
         <article class="team-profile reveal reveal-delay-1">
-          <div class="team-photo" aria-hidden="true"></div>
+          <div class="team-photo">
+            <img src="uploads/Steven-Baldacchino.jpeg" alt="Steven Baldacchino" loading="lazy">
+          </div>
           <h3 class="step-title">Steven Baldacchino</h3>
           <p class="section-label">Operations Director</p>
           <p class="step-desc">Steven Baldacchino oversees the operational side of R Group Finishing Ltd, ensuring that projects, logistics and day-to-day activities run efficiently. With a strong focus on coordination, organisation and execution, he plays a key role in maintaining operational standards and ensuring that the company's commitments to clients are delivered professionally and reliably.</p>
         </article>
         <article class="team-profile reveal reveal-delay-2">
-          <div class="team-photo" aria-hidden="true"></div>
+          <div class="team-photo">
+            <img src="uploads/Valeria-Arroyave.jpeg" alt="Valeria Arroyave" loading="lazy">
+          </div>
           <h3 class="step-title">Valeria Arroyave</h3>
           <p class="section-label">Administration &amp; Organisation</p>
           <p class="step-desc">Valeria Arroyave plays an important role in keeping the company organised and running smoothly. Responsible for administrative coordination and organisational support, she helps ensure that daily processes, client communications and internal activities are handled efficiently. Her dedication, attention to detail and organised approach contribute to the smooth running of the business.</p>
