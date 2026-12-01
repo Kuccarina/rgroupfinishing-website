@@ -131,14 +131,21 @@ nav {
   display: flex; align-items: center; justify-content: space-between;
   height: 68px; max-width: var(--max); margin: 0 auto; padding: 0 24px;
 }
+.nav-brand { display: flex; align-items: center; gap: 18px; flex-shrink: 0; }
+.nav-anniversary-img { display: block; height: 48px; width: auto; filter: brightness(1.07) url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22gold%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeComponentTransfer%3E%3CfeFuncR%20type%3D%22linear%22%20slope%3D%22.1451%22%20intercept%3D%22.8549%22%2F%3E%3CfeFuncG%20type%3D%22linear%22%20slope%3D%22.3412%22%20intercept%3D%22.6588%22%2F%3E%3CfeFuncB%20type%3D%22linear%22%20slope%3D%22.6980%22%20intercept%3D%22.3020%22%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#gold"); mix-blend-mode: multiply; }
 .nav-logo-img { height: 64px; width: auto; display: block; border-radius: 4px; }
-.nav-links { display: flex; gap: 32px; }
+.nav-links { display: flex; gap: clamp(16px, 2vw, 26px); }
 .nav-links a { font-size: .88rem; font-weight: 500; color: var(--ink-mid); letter-spacing: .04em; transition: color .2s; }
 .nav-links a:hover { color: var(--ink); }
 .nav-links a.active { color: var(--accent); }
 .nav-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 .nav-cta { font-size: .88rem; }
-@media (max-width: 860px) { .nav-links { display: none; } .nav-cta { display: none; } }
+@media (max-width: 1024px) { .nav-links { display: none; } .nav-cta { display: none; } }
+@media (max-width: 480px) {
+  .nav-brand { gap: 12px; }
+  .nav-brand .nav-logo-img { height: 52px; }
+  .nav-anniversary-img { height: 40px; }
+}
 
 /* ─── PAGE HEADER ────────────────────────────────────────── */
 .page-header {
@@ -267,7 +274,7 @@ footer { background: var(--bg-alt); padding: 56px 0 32px; border-top: 1px solid 
 /* ─── MOBILE NAV ─────────────────────────────────────────── */
 .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 6px; }
 .nav-burger span { display: block; width: 24px; height: 2px; background: var(--ink); transition: all .25s; border-radius: 2px; }
-@media (max-width: 860px) { .nav-burger { display: flex; } }
+@media (max-width: 1024px) { .nav-burger { display: flex; } }
 .nav-mobile { display: none; position: fixed; inset: 68px 0 0 0; background: rgba(9,9,12,0.98); z-index: 99; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
 .nav-mobile.open { display: flex; }
 .nav-mobile a:not(.btn) { font-family: var(--font-h); font-size: 1.5rem; color: rgba(255,255,255,.8); letter-spacing: .06em; transition: color .2s; text-transform: uppercase; }
@@ -279,13 +286,15 @@ footer { background: var(--bg-alt); padding: 56px 0 32px; border-top: 1px solid 
 <!-- NAV -->
 <nav>
   <div class="nav-inner">
-    <a href="index.html" aria-label="R Group Finishing — Home">
-      <img src="assets/logo.png" alt="R Group Finishing" class="nav-logo-img">
+    <a href="index.html" class="nav-brand" aria-label="R Group Finishing — Home. Celebrating 10 years in 2027.">
+      <img src="assets/logo.png" alt="" class="nav-logo-img">
+      <img src="assets/logo-10-years.png" alt="" class="nav-anniversary-img">
     </a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="index.html#services">Services</a></li>
       <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#team">Team</a></li>
       <li><a href="index.html#reviews">Reviews</a></li>
       <li><a href="index.html#gallery">Gallery</a></li>
       <li><a href="catalogues" class="active">Download Catalogues</a></li>
@@ -302,6 +311,7 @@ footer { background: var(--bg-alt); padding: 56px 0 32px; border-top: 1px solid 
   <a href="index.html"          onclick="closeMobileNav()">Home</a>
   <a href="index.html#services" onclick="closeMobileNav()">Services</a>
   <a href="index.html#about"    onclick="closeMobileNav()">About</a>
+  <a href="index.html#team"     onclick="closeMobileNav()">Team</a>
   <a href="index.html#reviews"  onclick="closeMobileNav()">Reviews</a>
   <a href="index.html#gallery"  onclick="closeMobileNav()">Gallery</a>
   <a href="catalogues"     onclick="closeMobileNav()">Download Catalogues</a>
